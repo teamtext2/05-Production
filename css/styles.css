@@ -170,10 +170,11 @@ header {
 }
 
 /* Logo */
-header h1 {
+header .logo {
     font-size: 1.55em;
     font-weight: 700;
     letter-spacing: 2px;
+    text-decoration: none;
     background: linear-gradient(135deg, var(--gold), var(--gold-light), var(--accent));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -181,7 +182,7 @@ header h1 {
     position: relative;
 }
 
-header h1::after {
+header .logo::after {
     content: '';
     position: absolute;
     inset: -4px -8px;
@@ -320,7 +321,7 @@ nav a:hover::before {
     }
 }
 
-.hero-content h2 {
+.hero-content h1 {
     font-size: clamp(2.8em, 7vw, 5em);
     font-weight: 700;
     letter-spacing: -1px;
